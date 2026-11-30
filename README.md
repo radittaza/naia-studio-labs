@@ -8,6 +8,7 @@ Website statis (HTML + CSS + JS), tanpa build step. Siap deploy ke Vercel.
 naia-studio-labs/
 ├── index.html            ← semua konten teks & struktur halaman
 ├── assets/               ← logo, favicon, foto tim (raditya.jpg, amanda.jpg)
+│   └── projects/<nama>/  ← foto proyek 1.jpg, 2.jpg, 3.jpg (16:10, 1200×750)
 │   ├── logo-light.png
 │   ├── logo-dark.png
 │   ├── logo-light-64.png
@@ -19,7 +20,7 @@ naia-studio-labs/
 │   ├── hero.css          ← beranda + animasi dashboard + marquee
 │   ├── about.css         ← section "Di balik Naia" (profil tim)
 │   ├── services.css      ← layanan + alur kerja
-│   ├── projects.css      ← slider proyek + ilustrasi mockup
+│   ├── projects.css      ← slider proyek, galeri foto, tombol demo
 │   ├── pricing.css       ← kartu harga + toggle
 │   ├── faq.css
 │   ├── contact.css
@@ -28,8 +29,8 @@ naia-studio-labs/
 └── js/
     ├── config.js         ← EMAIL & NOMOR WHATSAPP
     ├── pricing-data.js   ← HARGA & FITUR PAKET
-    ├── projects-data.js  ← DAFTAR PROYEK (judul, deskripsi, tag, screenshot)
-    ├── projects.js       ← render kartu proyek + ilustrasi bawaan
+    ├── projects-data.js  ← DAFTAR PROYEK (judul, deskripsi, tag, foto, link demo)
+    ├── projects.js       ← render kartu + galeri foto otomatis
     ├── theme.js          ← tombol mode terang/gelap
     ├── carousel.js       ← kartu geser + titik indikator (HP)
     ├── pricing.js        ← render kartu harga
@@ -47,7 +48,10 @@ naia-studio-labs/
 | Tampilan HP / tablet         | `css/responsive.css`    |
 | Teks, proyek, FAQ, link sosmed | `index.html` (cari komentar `<!-- ===== NAMA SECTION -->`) |
 | Foto tim                     | ganti `assets/raditya.jpg` / `assets/amanda.jpg` (1:1, 800×800 px) |
-| Proyek portofolio            | `js/projects-data.js` — ganti proyek `demo: true` dengan proyek asli; isi `image` untuk pakai screenshot |
+| Proyek portofolio            | `js/projects-data.js` — ganti proyek `concept: true` dengan proyek asli |
+| Foto proyek                  | taruh screenshot di `assets/projects/<nama>/`, daftarkan di `images` |
+| Link tombol demo             | isi `demoUrl` di `js/projects-data.js` (kosong = "Demo segera") |
+| Kecepatan galeri foto        | `INTERVAL` di `js/projects.js` |
 | Profil tim, pendidikan, sosmed | `index.html` → section TENTANG / TIM |
 
 ## Jalankan lokal

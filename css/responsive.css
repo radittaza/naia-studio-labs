@@ -116,16 +116,13 @@
   .projects{gap:12px;margin-inline:-16px;padding:4px 16px 8px;scroll-padding-inline:16px}
   .projects > .proj{flex-basis:86%;border-radius:20px}
   .proj:hover{transform:none}
-  .proj-visual{aspect-ratio:16/11;padding:44px 16px 14px}
-  .proj-visual .badge{top:12px;left:12px;font-size:10px}
-  .mock{width:94%}
   .proj-body{padding:18px 18px 20px;gap:6px}
   .proj-body h3{font-size:22px}
   .proj-body p{font-size:14px}
   .tags span{font-size:11px;padding:4px 9px}
-  .nfc-cards{transform:rotate(-6deg) scale(.62)}
-  .mock table{font-size:8.5px}
-  .mock th,.mock td{padding:5px 7px}
+  .proj-visual .badge{top:12px;left:12px;font-size:10px}
+  .proj-actions{padding-top:10px}
+  .btn-demo{flex:1;justify-content:center;padding:11px 14px;font-size:13.5px}
   .proj.cta-card{padding:24px}
   .proj.cta-card h3{font-size:28px}
 
